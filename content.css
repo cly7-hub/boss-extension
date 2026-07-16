@@ -1,0 +1,130 @@
+﻿@media screen {
+  #boss-assistant-panel {
+    position: fixed !important;
+    top: 10px !important;
+    right: 10px !important;
+    z-index: 2147483647 !important;
+    width: 320px !important;
+    max-height: 90vh !important;
+    background: #fff !important;
+    border: 2px solid #4A90D9 !important;
+    border-radius: 10px !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3) !important;
+    font-family: "Microsoft YaHei", sans-serif !important;
+    font-size: 13px !important;
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+  #boss-assistant-panel * {
+    pointer-events: auto !important;
+  }
+  #boss-assistant-panel .ba-header {
+    background: linear-gradient(135deg, #4A90D9, #357ABD) !important;
+    color: #fff !important;
+    padding: 10px 12px !important;
+    font-weight: bold !important;
+    font-size: 14px !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    cursor: move !important;
+    user-select: none !important;
+  }
+  #boss-assistant-panel .ba-header .ba-version {
+    font-size: 10px !important;
+    opacity: 0.8 !important;
+  }
+  #boss-assistant-panel .ba-body {
+    padding: 10px !important;
+    overflow-y: auto !important;
+    flex: 1 !important;
+  }
+  #boss-assistant-panel .ba-stats {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 6px !important;
+    margin-bottom: 10px !important;
+  }
+  #boss-assistant-panel .ba-stat {
+    background: #f5f7fa !important;
+    border-radius: 6px !important;
+    padding: 6px 8px !important;
+    text-align: center !important;
+  }
+  #boss-assistant-panel .ba-stat .ba-num {
+    font-size: 18px !important;
+    font-weight: bold !important;
+    color: #4A90D9 !important;
+  }
+  #boss-assistant-panel .ba-stat .ba-label {
+    font-size: 10px !important;
+    color: #999 !important;
+  }
+  #boss-assistant-panel .ba-buttons {
+    display: flex !important;
+    gap: 6px !important;
+    margin-bottom: 10px !important;
+  }
+  #boss-assistant-panel .ba-btn {
+    flex: 1 !important;
+    padding: 8px !important;
+    border: none !important;
+    border-radius: 6px !important;
+    font-size: 12px !important;
+    font-weight: bold !important;
+    cursor: pointer !important;
+    transition: all 0.2s !important;
+  }
+  #boss-assistant-panel .ba-btn-start {
+    background: #52c41a !important;
+    color: #fff !important;
+  }
+  #boss-assistant-panel .ba-btn-stop {
+    background: #ff4d4f !important;
+    color: #fff !important;
+  }
+  #boss-assistant-panel .ba-btn-debug {
+    background: #4A90D9 !important;
+    color: #fff !important;
+  }
+  #boss-assistant-panel .ba-btn-clear {
+    background: #faad14 !important;
+    color: #fff !important;
+  }
+  #boss-assistant-panel .ba-toggle {
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    margin-bottom: 8px !important;
+    padding: 6px !important;
+    background: #fff7e6 !important;
+    border-radius: 6px !important;
+    font-size: 11px !important;
+    color: #d46b08 !important;
+  }
+  #boss-assistant-panel .ba-toggle input {
+    cursor: pointer !important;
+  }
+  #boss-assistant-panel .ba-log {
+    max-height: 120px !important;
+    overflow-y: auto !important;
+    background: #f8f9fa !important;
+    border-radius: 6px !important;
+    padding: 6px !important;
+    font-size: 10px !important;
+    color: #666 !important;
+    line-height: 1.5 !important;
+    font-family: "Consolas", monospace !important;
+  }
+  #boss-assistant-panel .ba-log .log-info { color: #666; }
+  #boss-assistant-panel .ba-log .log-success { color: #52c41a; }
+  #boss-assistant-panel .ba-log .log-error { color: #ff4d4f; }
+  #boss-assistant-panel .ba-log .log-warn { color: #faad14; }
+  #boss-assistant-panel .ba-footer {
+    text-align: center !important;
+    font-size: 9px !important;
+    color: #ccc !important;
+    padding-top: 6px !important;
+  }
+}

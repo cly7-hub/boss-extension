@@ -1,0 +1,23 @@
+﻿{
+  "manifest_version": 3,
+  "name": "Boss直聘智能助手",
+  "version": "9.0.0",
+  "description": "智能筛选实习岗位，AI生成个性化打招呼消息",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["https://www.zhipin.com/*", "http://www.zhipin.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.zhipin.com/*", "http://www.zhipin.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}

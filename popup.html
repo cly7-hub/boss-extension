@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 300px; padding: 0; font-family: "Microsoft YaHei", sans-serif; }
+    .popup-header { background: #4A90D9; color: white; padding: 10px 15px; font-weight: bold; }
+    .popup-body { padding: 15px; }
+    .popup-btn { width: 100%; padding: 8px; margin: 4px 0; border: none; border-radius: 4px; color: white; cursor: pointer; font-size: 13px; }
+    .popup-btn.start { background: #52c41a; }
+    .popup-btn.stop { background: #ff4d4f; }
+    .popup-btn.debug { background: #4A90D9; }
+    .popup-btn.clear { background: #faad14; }
+    .popup-status { font-size: 11px; color: #999; text-align: center; padding: 5px; }
+  </style>
+</head>
+<body>
+  <div class="popup-header">Boss直聘助手 v9.0</div>
+  <div class="popup-body">
+    <button class="popup-btn start" id="startBtn">开始扫描</button>
+    <button class="popup-btn stop" id="stopBtn">停止</button>
+    <button class="popup-btn debug" id="debugBtn">调试DOM</button>
+    <button class="popup-btn clear" id="clearBtn">清除状态</button>
+    <div class="popup-status">请在Boss直聘岗位页面使用</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
